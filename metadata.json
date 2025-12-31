@@ -1,0 +1,5 @@
+{
+  "name": "Truth Lens Simulator",
+  "description": "A simulation of the Truth Lens browser extension. It demonstrates the media analysis logic (C2PA & AI Detection) and the overlay UI on a mock social media feed.",
+  "requestFramePermissions": []
+}
